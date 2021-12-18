@@ -30,7 +30,7 @@ The features that performed the best are the following: 10 game rolling FIP, rol
 <img src="https://github.com/kelvinm10/BDA_696/blob/final/Assignments/figures/rolling_kbb_diff_DMR.png">
 
 
-## Models
+# Models
 Using these "good" features I built a Support vector Classifier, Logistic Regression, and Random Forest for **both** of the dataframes described earlier (individual features and difference between features) as seen in the results below, the difference between the features performed the best. It should also be noted that as seen in the confusion matrices below for the support vector classifier, it is not predicting an away win often, and sometimes only predicting home team wins, which is obviously problematic and is something that I will explore in the future. Because of this, the tuned (using RandomizedSearchCV) logistic regression seems to be working best for the difference in features dataset, and the tuned random forest for the individual features dataset. To get these results, I performed a train/test split where the year 2012 was my test set,. and all other years were part of the training set. 5 fold Cross validation was also implemented when tuning each of the models through RandomizedSearchCV. 
 
 difference of features
@@ -71,7 +71,7 @@ SVC Individual Features ROC
 As you can see from the ROC curves and the accuracies of the models, these models are not the best, as only correctly predicting 54 - 55% of the winners in each game is not very effective. 
 
 
-## Conclusion
+# Conclusion
 In the end, the best model not including the SVC due to its bias towards the home team was the Logistic Regression model for the difference of features dataframe. This model had an accuracy of about 54% which is not great, but with further feature engineering and analysis, this accuracy could possibly go up. It seems as if no matter what features I created the models still did not perform too well, suggesting that predicting who will win a particular game is a hard problem and may require even more statistics not provided in the baseball database. In my free time in the future, I will continue to build more features and attempt to get the models to perform better. I may also continue to add more models and create different dataframes with different transformations in order to compare if these transformations have any effect on the feature importances and accuracy numbers.  
 
 
