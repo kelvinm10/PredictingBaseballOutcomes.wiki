@@ -16,10 +16,7 @@ All of the "historic" features were not good features, as they all had high p an
 ##`` "Good" Features
 The features that performed the best are the following: 10 game rolling FIP, rolling strikeouts per 9, 
 
-<p align="center">
-  <img src="/Users/KelvinM/Desktop/Diff_filtered_results.png" width="350" title="hover text">
-</p>
-
+[[https://github.com/kelvinm10/BDA_696/blob/final/Assignments/figures/LogitRocDiff.png|alt=octocat]]
 
 
 
