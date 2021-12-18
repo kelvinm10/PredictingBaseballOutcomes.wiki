@@ -71,6 +71,9 @@ SVC Individual Features ROC
 As you can see from the ROC curves and the accuracies of the models, these models are not the best, as only correctly predicting 54 - 55% of the winners in each game is not very effective. 
 
 
+## Conclusion
+In the end, the best model not including the SVC due to its bias towards the home team was the Logistic Regression model for the difference of features dataframe. This model had an accuracy of about 54% which is not great, but with further feature engineering and analysis, this accuracy could possibly go up. It seems as if no matter what features I created the models still did not perform too well, suggesting that predicting who will win a particular game is a hard problem and may require even more statistics not provided in the baseball database. In my free time in the future, I will continue to build more features and attempt to get the models to perform better. I may also continue to add more models and create different dataframes with different transformations in order to compare if these transformations have any effect on the feature importances and accuracy numbers.  
+
 
 
 
