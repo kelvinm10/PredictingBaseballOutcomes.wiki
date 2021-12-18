@@ -11,12 +11,12 @@ I constructed 17 different features in order to attempt to capture an advantage 
 
 ## "Bad" Features
 All of the "historic" features were not good features, as they all had high p and t values and also ranked at the bottom of most of the feature importance rankings. This was somewhat surprising to me, because most really good pitchers also have really good "historic" statistics, which I thought would be good in predicting single game results, but it turns out this was not the case. Baseball is a "hot" and "cold" game, meaning that even very good players go through stretches of times where they are not performing well, which may explain why these features are performing poorly. This was my justification for creating the rolling features in order to possibly capture some of these hot and cold streaks, and for the most part, these rolling features did perform better than the historic ones. Also the temperature difference and wind difference proved to be not a good feature, which is what I expected, as I wouldn't suspect temperature differences and/or wind speed differences to have much of an effect on predicting who would win a game.
+[[https://github.com/kelvinm10/BDA_696/blob/final/Assignments/figures/historic_h9_diff_dmr.png|alt=historic hits per 9]]
 
 
 ##`` "Good" Features
-The features that performed the best are the following: 10 game rolling FIP, rolling strikeouts per 9, 
+The features that performed the best are the following: 10 game rolling FIP, rolling strikeouts per 9, rolling hits per 9, rolling opponent's batting average, rolling WHIP, team_win_percentage and rolling_bullpen_whip
 
-[[https://github.com/kelvinm10/BDA_696/blob/final/Assignments/figures/LogitRocDiff.png|alt=octocat]]
 
 
 
